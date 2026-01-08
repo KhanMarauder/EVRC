@@ -1,0 +1,4 @@
+fn _start!() {
+	let x!;
+	return x;
+}
